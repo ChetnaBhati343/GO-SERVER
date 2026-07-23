@@ -3,16 +3,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Contact Form | Go Server</title>
+    <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-    <div>
-        <form method="POST" action="/form">
-            <label>Name</label><input name="name" type="text" value=""/>
-            <label>Address</label><input name="address" type="text" value=""/>
-        
-            <input type="submit" value="submit"/>
-        </form>
-    </div>
+    <main class="container">
+        <section class="card">
+            <h1>Contact Form</h1>
+            <p class="subtitle">Fill in your details and submit the form to the Go server.</p>
+
+            <form method="POST" action="/form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input id="name" name="name" type="text" placeholder="Enter your name" required minlength="2">
+                    <p class="help-text">At least 2 characters.</p>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Address</label>
+                    <input id="address" name="address" type="text" placeholder="Enter your address" required minlength="5">
+                    <p class="help-text">At least 5 characters.</p>
+                </div>
+
+                <input type="submit" value="Submit">
+            </form>
+
+            <p style="margin-top: 1.5rem;">
+                <a class="button button-secondary" href="/">Back to Home</a>
+            </p>
+        </section>
+    </main>
 </body>
 </html>
